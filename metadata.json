@@ -1,0 +1,6 @@
+{
+  "name": "Suryaakant Karande Taxation & Accounting",
+  "description": "Professional taxation and accounting services website with an online booking and contact form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
